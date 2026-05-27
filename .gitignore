@@ -1,9 +1,2 @@
 .env
-api_rag.py
-with_history_app.py
-website_pdf.py
-web_pdf_history.py
-temp.pdf
-personalized_app.py
-app.py
-research_papers
+myenv
